@@ -67,6 +67,7 @@ Estimated effects, holding all other features equal:
 * Add location in a simplified form, since prices vary by market.
 * Train non-linear models such as decision trees.
 * Retrain regularly as the used car market changes.
+* Consider removing exotic and clasic cars as their value is not aligned with features of regular every day cars.
 
 ## Repository structure
 
